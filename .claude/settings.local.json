@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//Users/d.h/**)",
+      "Bash(npx tsc *)"
+    ]
+  }
+}

@@ -2,7 +2,7 @@
 
 import type { Movie } from "../types";
 
-export const movie1: Movie[] = [
+export const movies: Movie[] = [
   {
     id: 1,
     name: "인셉션",
@@ -25,9 +25,6 @@ export const movie1: Movie[] = [
       ],
     },
   },
-];
-
-export const movie2: Movie[] = [
   {
     id: 2,
     name: "나홀로집에",
@@ -50,9 +47,6 @@ export const movie2: Movie[] = [
       ],
     },
   },
-];
-
-export const movie3: Movie[] = [
   {
     id: 3,
     name: "쇼생크 탈출",
@@ -75,9 +69,6 @@ export const movie3: Movie[] = [
       ],
     },
   },
-];
-
-export const movie4: Movie[] = [
   {
     id: 4,
     name: "인터스텔라",
