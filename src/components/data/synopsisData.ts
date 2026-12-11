@@ -1,7 +1,5 @@
 // 줄거리 데이터 저장
 
-import type { plotsType } from "../types";
-
 export const plots = [
   {
     movieId: 1,

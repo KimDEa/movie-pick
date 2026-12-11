@@ -11,7 +11,7 @@ import { useState } from "react";
 import type { Movie } from "./components/types";
 
 export default function App() {
-  const [movieId, setMovieId] = useState(3);
+  const [movieId] = useState(3);
   let matchedId: Movie = movies[0];
   for (let i of movies) {
     if (i.id === movieId) {

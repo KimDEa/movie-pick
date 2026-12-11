@@ -7,9 +7,6 @@
 // ReviewList.tsx	        리뷰 및 평점
 // RecommendedMovies.tsx	추천 영화
 
-import movieInfo from "./MovieInfo";
-import getCastList from "./CastList";
-
 export default function Header() {
   return (
     <header className="px-1 py-1 flex justify-between items-center">

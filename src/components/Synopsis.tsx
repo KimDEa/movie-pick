@@ -1,9 +1,7 @@
 // Synopsis.tsx	            줄거리
 
-import type { plotsType } from "./types";
 import type { Movie } from "./types";
 import { plots } from "./data/synopsisData";
-import { movies } from "./data/movies";
 
 type Props = {
   movie: Movie;

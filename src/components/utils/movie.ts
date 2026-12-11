@@ -7,14 +7,7 @@
 // 함수 실행 결과를 실제 화면에 표시하세요.
 // 함수명은 역할을 알 수 있도록 작성하세요.
 
-import type {
-  Movie,
-  AgeRating,
-  Review,
-  ageBedge,
-  ShowStatus,
-  statusBedge,
-} from "../types";
+import type { AgeRating, ageBedge, ShowStatus, statusBedge } from "../types";
 
 export function getDisplayRuntime(runtime: number): string {
   return `${Math.floor(runtime / 60)}시간 ${runtime % 60}분`;

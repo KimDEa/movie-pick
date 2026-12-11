@@ -1,5 +1,4 @@
 import type { Movie } from "./types";
-import { movies } from "./data/movies";
 
 type Props = {
   movie: Movie;

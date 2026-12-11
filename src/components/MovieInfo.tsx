@@ -1,8 +1,7 @@
 // 영화 포스터 및 기본 정보
 // MovieInfo.tsx	        영화 포스터 및 기본 정보
 
-import { movies } from "./data/movies";
-import type { ageBedge, Movie, statusBedge } from "./types";
+import type { Movie } from "./types";
 import {
   getAgeBedge,
   getDisplayRuntime,
