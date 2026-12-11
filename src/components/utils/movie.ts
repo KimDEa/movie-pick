@@ -7,52 +7,45 @@
 // 함수 실행 결과를 실제 화면에 표시하세요.
 // 함수명은 역할을 알 수 있도록 작성하세요.
 
-import { movies } from "../data/movies";
-import type { AgeRating } from "../types";
+import type {
+  Movie,
+  AgeRating,
+  Review,
+  ageBedge,
+  ShowStatus,
+  statusBedge,
+} from "../types";
 
-function displayRuntime() {
-  const runTime: number[] = [];
-  for (const m of movies) {
-    runTime.push(m.runtime);
-  }
-  const timeFormat: string[] = [];
-  for (let f of runTime) {
-    let hours: number = Math.floor(f / 60);
-    let min: number = Math.floor(f % 60);
-    timeFormat.push(`${Math.round(hours)}시 ${Math.round(min)}분`);
-  }
-  console.log(runTime);
-  console.log(timeFormat);
+export function getDisplayRuntime(runtime: number): string {
+  return `${Math.floor(runtime / 60)}시간 ${runtime % 60}분`;
 }
 
-displayRuntime();
-
-function meanScore() {
-  const scores: number[] = [];
-  for (let s of movies) {
-    let total: number = 0;
-    for (let i of s.review.scoreBymember) {
-      total = total + i;
-    }
-    scores.push(total / s.review.scoreBymember.length);
+export function getMeanScore(scores: number[]): number {
+  let total: number = 0;
+  for (let i of scores) {
+    total = total + i;
   }
-  console.log(scores);
+  return total / scores.length;
 }
-meanScore();
 
-function bedge() {
-  const ageCategory: { name: string; color: string }[] = [];
-  for (let c of movies) {
-    if (c.agerating === "12세 이상") {
-      ageCategory.push({ name: "12", color: "bg-yellow-500" });
-    } else if (c.agerating === "15세 이상") {
-      ageCategory.push({ name: "15", color: "bg-blue-500" });
-    } else if (c.agerating === "청소년 관람불가") {
-      ageCategory.push({ name: "청소년 관람불가", color: "bg-red-500" });
-    } else if (c.agerating === "전체이용가") {
-      ageCategory.push({ name: "전체 이용가", color: "bg-green-500" });
-    }
+export function getAgeBedge(rating: AgeRating): ageBedge {
+  if (rating === "12세 이상") {
+    return { name: "12", color: "bg-yellow-500" };
+  } else if (rating === "15세 이상") {
+    return { name: "15", color: "bg-blue-500" };
+  } else if (rating === "청소년 관람불가") {
+    return { name: "청소년 관람불가", color: "bg-red-500" };
+  } else {
+    return { name: "전체 이용가", color: "bg-green-500" };
   }
-  console.log(ageCategory);
 }
-bedge();
+
+export function getStatusBedge(status: ShowStatus): statusBedge {
+  if (status === "상영중") {
+    return { name: "상영중", color: "bg-green-500" };
+  } else if (status === "개봉예정") {
+    return { name: "개봉예정", color: "bg-blue-500" };
+  } else {
+    return { name: "상영종료", color: "bg-red-500" };
+  }
+}

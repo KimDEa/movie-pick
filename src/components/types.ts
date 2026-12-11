@@ -34,6 +34,7 @@ export type Movie = {
   releaseDay: number;
   releaseYear: number;
   review: Review;
+  poster: string;
 };
 
 export type CastMember = {
@@ -42,7 +43,21 @@ export type CastMember = {
 };
 
 export type Review = {
-  id: number;
   scoreBymember: number[];
   reviewBysns: string[];
+};
+
+export type ageBedge = {
+  name: string;
+  color: string;
+};
+
+export type statusBedge = {
+  name: string;
+  color: string;
+};
+
+export type plotsType = {
+  movieId: string[];
+  plot: string[];
 };
