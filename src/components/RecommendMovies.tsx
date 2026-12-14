@@ -31,7 +31,6 @@ export default function changeMovieId({ movies, setMovieId }: Props) {
             </button>
           </div>
         ))}
-        ;
       </div>
     </section>
   );
